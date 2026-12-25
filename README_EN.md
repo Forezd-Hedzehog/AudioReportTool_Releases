@@ -14,7 +14,7 @@ Audio Report Tool is a Windows x64 application for batch processing FLAC music c
 - Splitting album FLAC files into individual tracks, with metadata and cover-art transfer.
 - Audio analysis: DR, Crest Factor, Integrated LUFS, LRA, True Peak, and Sample Peak.
 - PNG reports featuring waveforms, spectrum, frequency response, and spectrograms.
-- TXT release descriptions with BBCode; optional BitTorrent v1 torrent creation and ImageBan image publishing.
+- TXT release descriptions with BBCode, BitTorrent v1 torrent creation, and optional integration with ImageBan, an image hosting service.
 - Interface in Russian, English, and Bulgarian; light and dark themes; built-in offline help.
 
 ## Download
@@ -29,7 +29,7 @@ Windows x64 · FLAC with CUE · 16-bit PCM. The application is distributed as a 
 
 Source FLAC and WAV files are not modified. CUE files and cover art in the source folder may be updated; backups are created before replacement.
 
-Updates are checked through GitHub. ImageBan publishing is optional: selected logo images, prepared covers, and PNG reports may be uploaded to the service. Source FLAC, WAV, and CUE files, as well as the application event log, are not uploaded. Local copies of successfully uploaded images may be deleted, and PNG reports are not kept on disk by default.
+Updates are checked through GitHub.
 
 ## License
 
