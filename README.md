@@ -1,66 +1,66 @@
 # Audio Report Tool
 
-[Русская версия](README_RU.md)
+[English version](README_EN.md)
 
-A Windows x64 application for batch processing FLAC music collections with CUE sheets. Audio Report Tool splits album files into individual tracks, prepares metadata and cover art, performs audio analysis, and creates reports and release description materials.
+Audio Report Tool – программа для Windows x64, предназначенная для пакетной подготовки музыкальных коллекций FLAC с разметкой CUE. Она разделяет альбомы на отдельные дорожки, подготавливает метаданные и обложки, выполняет аудиоанализ и создаёт отчёты и материалы для оформления раздачи.
 
-![Audio Report Tool main window](assets/main-window.webp)
+![Главное окно Audio Report Tool](assets/main-window.webp)
 
-## Download
+## Скачать
 
-Download the application from the [Releases](https://github.com/Forezd-Hedzehog/AudioReportTool_Releases/releases) page.
+Загрузить программу можно на странице [Releases](https://github.com/Forezd-Hedzehog/AudioReportTool_Releases/releases).
 
-Release pages contain the corresponding application packages and version-specific notes.
+На странице каждого выпуска размещаются соответствующие архивы программы и описание изменений.
 
-## Features
+## Возможности
 
-- Batch processing of album collections with Image CUE, Mixed CUE, and Tracks CUE.
-- Splitting album FLAC files into individual tracks.
-- Metadata transfer and cover-art embedding in output FLAC tracks.
-- Audio analysis: DR, Crest Factor, Integrated LUFS, LRA, True Peak, and Sample Peak.
-- PNG reports with waveform, spectrum/frequency response, and spectrogram visualizations.
-- Automatic generation of release description text in TXT format with BBCode markup.
-- Optional creation of a BitTorrent v1 torrent file.
-- Optional image publication through ImageBan.
-- Russian, English, and Bulgarian interface localization.
-- Light and dark themes and built-in offline help.
+- Пакетная обработка альбомов с Image CUE, Mixed CUE и Tracks CUE.
+- Разделение альбомных FLAC на отдельные дорожки.
+- Перенос метаданных и встраивание обложек в выходные FLAC.
+- Аудиоанализ: DR, Crest Factor, Integrated LUFS, LRA, True Peak и Sample Peak.
+- PNG-отчёты с формой сигнала, спектром/АЧХ и спектрограммой.
+- Автоматическое создание текста оформления раздачи в формате TXT с BBCode-разметкой.
+- Необязательное создание BitTorrent v1-файла.
+- Необязательная публикация изображений через ImageBan.
+- Локализация интерфейса на русский, английский и болгарский языки.
+- Светлая и тёмная темы, встроенная офлайн-справка.
 
-## Quick start
+## Быстрый старт
 
-1. Download and extract the application archive.
-2. Run `AudioReportTool.exe`.
-3. Select the source collection folder and a separate destination folder.
-4. Click **Start processing** and monitor the album queue and Events panel.
+1. Скачайте и распакуйте архив программы.
+2. Запустите `AudioReportTool.exe`.
+3. Выберите исходную папку с коллекцией и отдельную папку для результата.
+4. Нажмите **«Начать обработку»** и следите за очередью альбомов и панелью «События».
 
-## System requirements
+## Системные требования
 
 - Windows x64.
-- Source albums in FLAC with matching CUE files.
-- 16-bit PCM audio only.
-- Free disk space for the processed albums and generated reports.
+- Исходные альбомы в формате FLAC с соответствующими CUE-файлами.
+- Поддерживается только 16-битный PCM.
+- Свободное место на диске для обработанных альбомов и отчётов.
 
-The application is distributed as self-contained software. A separate .NET Runtime installation is not required.
+Программа распространяется в self-contained формате – отдельно устанавливать .NET Runtime не требуется.
 
-## Source files and processing
+## Исходные файлы и обработка
 
-Source FLAC and WAV files are not modified or moved.
+Исходные FLAC и WAV не изменяются и не перемещаются.
 
-A CUE file may be prepared and replaced when required. Its previous version is saved alongside it as `.cue.bak`. Existing backup files are never overwritten.
+При необходимости CUE-файл подготавливается и заменяется. Его предыдущая версия сохраняется рядом в файле `.cue.bak`. Существующие резервные копии не перезаписываются.
 
-Cover images may also be updated in the source album folder during processing. The original `Cover.png` or `Cover.jpg` may be moved to `Cover.png.bak` or `Cover.jpg.bak`, and the prepared `Cover.jpg` is placed in its place. Existing backup files are never overwritten.
+Обложки также могут обновляться непосредственно в исходной папке альбома. Оригинал `Cover.png` или `Cover.jpg` может быть перемещён в `Cover.png.bak` или `Cover.jpg.bak`, а на его место записывается подготовленный `Cover.jpg`. Существующие резервные копии не перезаписываются.
 
-## Network and privacy
+## Конфиденциальность и сетевые функции
 
-The application checks for updates through GitHub when it starts.
+При запуске программа проверяет наличие обновлений через GitHub.
 
-ImageBan publication is optional. Saving an ImageBan API key enables automatic upload attempts during subsequent batch processing. A key is not required for local processing or report generation. The application may upload the selected band/logo image, prepared album covers, and full-size PNG reports. The source collection folder name is used as the ImageBan album name, and uploaded image filenames are sent to the service.
+Публикация через ImageBan необязательна. Сохранение API-ключа ImageBan включает автоматические попытки загрузки при последующих пакетных запусках. Для локальной обработки и создания отчётов ключ не требуется. Программа может загружать выбранное изображение band/logo, подготовленные обложки альбомов и полноразмерные PNG-отчёты. Имя исходной папки коллекции используется как имя альбома на ImageBan; имена загружаемых файлов также передаются сервису.
 
-Source FLAC, WAV, CUE files, and the application event log are not uploaded through this feature.
+Исходные FLAC, WAV, CUE и журнал событий приложения через эту функцию не загружаются.
 
-After a successful upload, local copies of uploaded prepared covers and the selected band/logo file may be deleted.
+После успешной загрузки локальные копии загруженных подготовленных обложек и выбранный файл band/logo могут удаляться.
 
-PNG reports are not kept on disk by default: they are deleted after the attempt to generate the BBCode description, regardless of ImageBan configuration or upload results. To retain them, enable **Keep PNG reports on disk** in Settings. The generated BBCode may contain external ImageBan image URLs.
+PNG-отчёты по умолчанию не сохраняются на диске: они удаляются после попытки создать BBCode-текст независимо от наличия ключа ImageBan и результата загрузки. Чтобы оставить отчёты локально, включите в настройках **«Сохранять PNG-отчёты»**. Создаваемый BBCode может содержать внешние ссылки на изображения ImageBan.
 
-## License
+## Лицензия
 
-The original project code is licensed under the MIT License. Third-party components retain their own licenses. License texts and third-party notices are included with the application distribution.
+Оригинальный код проекта распространяется по лицензии MIT. Сторонние компоненты сохраняют собственные лицензии. Тексты лицензий и уведомления о сторонних компонентах входят в дистрибутив программы.
