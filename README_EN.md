@@ -4,7 +4,9 @@
 
 A Windows x64 application for batch processing FLAC music collections with CUE sheets. Audio Report Tool splits album files into individual tracks, prepares metadata and cover art, performs audio analysis, and creates reports and release description materials.
 
-![Audio Report Tool main window](assets/main-window.webp)
+<p align="center">
+  <img src="assets/main-window.webp" alt="Audio Report Tool main window" />
+</p>
 
 ## Download
 
