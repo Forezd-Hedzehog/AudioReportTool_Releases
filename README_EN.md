@@ -47,4 +47,4 @@ The application is distributed as a self-contained package; a separate .NET Runt
 
 ## License
 
-Original project code is released under the [MIT License](LICENSE). Third-party components retain their own licenses; license texts and notices are included with the application distribution.
+Original project code is released under the MIT License. Third-party components retain their own licenses; license texts and notices are included with the application distribution.
